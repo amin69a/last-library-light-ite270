@@ -1,0 +1,34 @@
+{
+  "promptNumber": 12,
+  "promptAuthor": "Parent AI assistant under student direction; not a student-authored message",
+  "exactReceivedPrompt": "Context: Assignment2 requires 7 matching clips, >=4 own clips, 3D, ambience crossfades, own voice, 4 distinct scroll effects, title/reduced motion and honest logs. Goal: final source-based completion audit with specific remaining user action. Constraints: no browser or microphone; never describe the preview as fully complete if voice is absent; distinguish reviewed source from executed tests. Output: exact prompt and findings work/capstone2-review-12.json, plus list all 12 report paths. Check: real files, manifest null entries, recording workflow, public vs local delivery boundary and any remaining blockers. Prompt 12.",
+  "findings": [
+    "Seven unique original scene MP4s and seven unique posters exist. Read-only FFmpeg metadata checks passed for all seven:8 seconds,1280x720,H.264/yuv420p and well below20MB. The generator is original AI-assisted vector animation, satisfying the permitted creation method rather than claiming filming.",
+    "The separate Three.js drawer is genuine box-geometry3D with lights, perspective camera, cards and a sliding tray. Non-overlap and reduced-motion behavior are designed in source, but actual WebGL rendering and phone layout were not browser-verified by this reviewer.",
+    "Seven synthesized ambience tracks and a bell cue exist. Source construction has soft edges and closely matched pre-encode RMS. Cross-fades and central audio controls are implemented in source; audible behavior and decoded MP3 levels remain separate checks.",
+    "Four distinct scroll effects plus the story-title animation are implemented in source. Their narrative purposes are documented in README and review06. Reduced motion is handled for video, text/title animation, lamp drift, route and3D pose.",
+    "The primary remaining user action is seven real own-voice recordings, read exactly from the317-word scene script. The manifest is all null. No narration playback/caption match can be honestly marked complete until those recordings are supplied, integrated and checked.",
+    "The recording studio provides exact per-scene text, local preview and downloads. A fresh source read confirms the earlier fixes: Record starts disabled until scripts load, is disabled during permission, microphone tracks stop in catch/onstop/pagehide, and Start is re-enabled only after stop cleanup. No microphone was used in this audit.",
+    "A fresh controller source read confirms improvements after earlier reviews: stale global video-token pausing was replaced with current wantsVideo/active/paused/visibility/reduced checks; failed audio contexts are closed; and scene5 bell can run after initial sound loading with a per-visit guard.",
+    "Potential issue still present in inspected source: Pause All pauses text/title opacity animations at their current play times. An essential paragraph can remain faint or transparent if paused early. Finish text reveals before freezing other motion or verify a readable paused state.",
+    "Twelve actual parent-to-reviewer prompt messages have now been received and individually recorded. PROMPT_LOG.md still needs to be generated with these exact prompts, actual findings, fixes and honest verification limits. These prompts are assistant-authored under student direction, not twelve invented student messages.",
+    "This audit establishes local files and source intent only. It does not verify that this Assignment2 revision is public, that the existing live URL has been updated, or that a final email was sent. Final delivery must distinguish preview/local package from deployed work, and must not describe missing narration as complete."
+  ],
+  "verificationLimits": "Source and file-existence audit only. No browser, microphone, listening, network or deployment verification performed.",
+  "mutationsPerformed": "Only the explicitly requested review report was created.",
+  "requiredUserAction": "Supply seven real student voice recordings, one per exact scene script.",
+  "reportPaths": [
+    "C:\\Users\\Amin\\Documents\\Codex\\2026-10-27\\new-chat\\work\\capstone2-review-01.json",
+    "C:\\Users\\Amin\\Documents\\Codex\\2026-10-27\\new-chat\\work\\capstone2-review-02.json",
+    "C:\\Users\\Amin\\Documents\\Codex\\2026-10-27\\new-chat\\work\\capstone2-review-03.json",
+    "C:\\Users\\Amin\\Documents\\Codex\\2026-10-27\\new-chat\\work\\capstone2-review-04.json",
+    "C:\\Users\\Amin\\Documents\\Codex\\2026-10-27\\new-chat\\work\\capstone2-review-05.json",
+    "C:\\Users\\Amin\\Documents\\Codex\\2026-10-27\\new-chat\\work\\capstone2-review-06.json",
+    "C:\\Users\\Amin\\Documents\\Codex\\2026-10-27\\new-chat\\work\\capstone2-review-07.json",
+    "C:\\Users\\Amin\\Documents\\Codex\\2026-10-27\\new-chat\\work\\capstone2-review-08.json",
+    "C:\\Users\\Amin\\Documents\\Codex\\2026-10-27\\new-chat\\work\\capstone2-review-09.json",
+    "C:\\Users\\Amin\\Documents\\Codex\\2026-10-27\\new-chat\\work\\capstone2-review-10.json",
+    "C:\\Users\\Amin\\Documents\\Codex\\2026-10-27\\new-chat\\work\\capstone2-review-11.json",
+    "C:\\Users\\Amin\\Documents\\Codex\\2026-10-27\\new-chat\\work\\capstone2-review-12.json"
+  ]
+}

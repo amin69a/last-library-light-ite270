@@ -1,0 +1,17 @@
+{
+  "promptNumber": 8,
+  "promptAuthor": "Parent AI assistant under student direction; not a student-authored message",
+  "exactReceivedPrompt": "Context: site/narration-studio.html and recordings/READ-THIS-FIRST.txt. Goal: review own-voice recording workflow and privacy. Constraints: no microphone use or permission requests, source-only. Output: exact prompt and findings work/capstone2-review-08.json. Check: seven exact scripts, separate scene filenames, playable preview, local download, microphone stopped, no upload endpoint, browser failure messages. Prompt 8.",
+  "findings": [
+    "The studio loads seven scene scripts from local story-script.json, asks the student to read only that text and downloads separate voiceN.webm files or voiceN.m4a when recording as audio/mp4. A native audio preview is shown after Stop.",
+    "Recording starts only after the user activates Start recording and grants getUserMedia audio permission. The code has no voice upload endpoint: the completed Blob is previewed with an object URL and downloaded through an anchor.",
+    "Normal onstop cleanup stops every microphone track; pagehide also stops tracks. Source-only review did not use a microphone or request permission.",
+    "Potential microphone cleanup defect: if getUserMedia succeeds but MediaRecorder construction/start fails, catch only displays the error and does not stop the granted tracks. Stop tracks in catch as well.",
+    "Potential rapid-click race: Start is disabled only after the asynchronous permission operation and recorder.start. Multiple clicks while permission is pending can create multiple streams. Disable Start immediately when handling the first click.",
+    "Potential rapid-stop/restart race: Stop re-enables Start before the asynchronous onstop callback completes, while recorder/stream/chunks are shared globals. A new recording can be confused with the previous callback. Re-enable Start only after onstop cleanup, or capture each recorder/stream locally.",
+    "Start is initially enabled before story JSON loads; clicking it immediately can record without a valid scene filename. Initialize it disabled and enable only after successful script loading.",
+    "Errors are surfaced to the status region; the guide accurately requires real student voice and does not claim supplied narration already exists."
+  ],
+  "verificationLimits": "Source inspection only; no browser execution, microphone use or listening performed.",
+  "mutationsPerformed": "Only this explicitly requested report file was created."
+}

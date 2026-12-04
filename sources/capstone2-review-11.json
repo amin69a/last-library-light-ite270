@@ -1,0 +1,17 @@
+{
+  "promptNumber": 11,
+  "promptAuthor": "Parent AI assistant under student direction; not a student-authored message",
+  "exactReceivedPrompt": "Context: site/ASSET_LOG.md and README.md now exist in outputs/module9-assignment2. Goal: audit every public asset category against provenance, license and credit claims. Constraints: no network/UI; no project edits; do not infer missing voice exists. Output: exact prompt and findings work/capstone2-review-11.json. Check: MP4/posters, 7 ambience plus bell, Three.js license and version, fonts licenses, template credit, original vs stock/generated status. Prompt 11.",
+  "findings": [
+    "ASSET_LOG.md covers all seven original MP4s, their seven posters, each of the seven synthesized ambience tracks, the choice bell, pending narration, the original model code, both Three.js modules/license, both fonts/licenses, favicon, adapted site code, script export, narration manifest and recording studio.",
+    "The audio entries accurately say procedural synthesis rather than field recording. README explicitly distinguishes the earlier proposed filming/Blender plan from the actual vector-animation and live-Three.js production. No stock or retained practice video is asserted.",
+    "The local Three.js core declares revision187 and source metadata gives version0.187.0. vendor/LICENSE is MIT with copyright2010-2026 three.js authors, and the module header agrees. The asset log retains the license and credit but could state version0.187.0 directly instead of pointing to ../sources/three-version.json, which may sit outside a site-only publication.",
+    "Inter-OFL.txt contains Copyright2020 The Inter Project Authors and SIL OFL1.1. LibreBaskerville-OFL.txt contains Copyright2012 The Libre Baskerville Project Authors, its reserved font name, and SIL OFL1.1. Generic project-author credits in the log are supported by the retained full licenses.",
+    "The instructor starter is credited as a course-supplied educational template. No unsupported MIT or public-domain license is invented for it. Tool executables are identified as creation tools rather than media to be served.",
+    "Original project asset entries identify authorship/method and AI assistance rather than a standardized redistribution license. That is honest provenance for original coursework; external asset licenses are separately retained.",
+    "Both README and the asset log explicitly say real student narration is not yet provided. The current manifest has seven null entries. The voice requirement must remain pending.",
+    "README references PROMPT_LOG.md, but that file was not yet present in the site directory at the instant of this review. It still needs to be generated from the actual numbered prompt reports before final publication."
+  ],
+  "verificationLimits": "Source and file-existence audit only. No browser, microphone, listening, network or deployment verification performed.",
+  "mutationsPerformed": "Only the explicitly requested review report was created."
+}

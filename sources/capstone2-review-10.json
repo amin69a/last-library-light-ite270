@@ -1,0 +1,100 @@
+{
+  "promptNumber": 10,
+  "promptAuthor": "Parent AI assistant under student direction; not a student-authored message",
+  "exactReceivedPrompt": "Context: seven produced MP4s and posters under outputs/module9-assignment2/site/media. Goal: verify file specifications and uniqueness. Constraints: read-only, use existing work/video-tools/package/ffmpeg.exe for metadata if useful, do not claim playback testing. Output: exact prompt and findings work/capstone2-review-10.json. Check: 5-20 sec, <=1920x1080, <20MB, H.264 browser compatibility, corresponding seven posters and unique hashes. Prompt 10.",
+  "findings": [
+    "All seven specification checks passed:[True, True, True, True, True, True, True]. Each metadata record identifies8-second1280x720 H.264 video in yuv420p format, with a corresponding JPEG poster.",
+    "All seven MP4 SHA256 hashes are unique:True. All seven poster hashes are unique:True.",
+    "The MP4 byte sizes are far below20MB. The generator requests +faststart, appropriate for progressive web loading; atom order was not independently inspected in this review.",
+    "FFmpeg metadata inspection does not prove playback in the target Chrome/mobile browser or that a poster appears immediately on a slow connection."
+  ],
+  "verificationLimits": "Read-only FFmpeg metadata and SHA256 checks performed. No browser playback or visual poster review performed in this numbered audit.",
+  "mutationsPerformed": "Only this explicitly requested report file was created.",
+  "allSpecificationChecksPass": true,
+  "media": [
+    {
+      "scene": 1,
+      "bytes": 98947,
+      "sha256": "3dece762dffc3a8fb6d9f87968bd412b47e3a1dc6c006085d8292441be9f4b72",
+      "durationSeconds": 8.0,
+      "videoStream": "Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p, 1280x720 [SAR 1:1 DAR 16:9], 95 kb/s, 24 fps, 24 tbr, 12288 tbn, 48 tbc (default)",
+      "width": 1280,
+      "height": 720,
+      "posterExists": true,
+      "posterBytes": 41973,
+      "posterSha256": "459a22a529155d73952b38e55d6e5af970018db39d1eadb8e1042b43f3efb834"
+    },
+    {
+      "scene": 2,
+      "bytes": 67617,
+      "sha256": "afdd5248442196dd233f6ada5dfdc63e20aeadbd38b62d1837bffcb53980fb20",
+      "durationSeconds": 8.0,
+      "videoStream": "Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p, 1280x720 [SAR 1:1 DAR 16:9], 64 kb/s, 24 fps, 24 tbr, 12288 tbn, 48 tbc (default)",
+      "width": 1280,
+      "height": 720,
+      "posterExists": true,
+      "posterBytes": 30262,
+      "posterSha256": "2d637e96e9f8d04a895d330a8cd1fde19f14e6d0ecb210a226e97b9bc935abc1"
+    },
+    {
+      "scene": 3,
+      "bytes": 60335,
+      "sha256": "e64aac48a35c7b0a2f57d125a3804d8dfb6d8b36a148d20e056e0830c3adbb86",
+      "durationSeconds": 8.0,
+      "videoStream": "Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p, 1280x720 [SAR 1:1 DAR 16:9], 57 kb/s, 24 fps, 24 tbr, 12288 tbn, 48 tbc (default)",
+      "width": 1280,
+      "height": 720,
+      "posterExists": true,
+      "posterBytes": 36477,
+      "posterSha256": "01abbeac963e9b6d27de0894a95bca2c7e7cb4e62a7eadaa3556f42e75aeffc9"
+    },
+    {
+      "scene": 4,
+      "bytes": 53165,
+      "sha256": "27f672d9769e9e057be6b58f5cdde0f049cd238b023c7b81feda86eeb9421cb7",
+      "durationSeconds": 8.0,
+      "videoStream": "Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p, 1280x720 [SAR 1:1 DAR 16:9], 50 kb/s, 24 fps, 24 tbr, 12288 tbn, 48 tbc (default)",
+      "width": 1280,
+      "height": 720,
+      "posterExists": true,
+      "posterBytes": 27625,
+      "posterSha256": "89665869cbab367527f8b2817c0422022e7335a5b4713d9a969b87bd53ee3462"
+    },
+    {
+      "scene": 5,
+      "bytes": 56250,
+      "sha256": "20ca1451706e56ba9c279c1ecbfd863bb9d457f6480c7b61343c0201ed1a6178",
+      "durationSeconds": 8.0,
+      "videoStream": "Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p, 1280x720 [SAR 1:1 DAR 16:9], 53 kb/s, 24 fps, 24 tbr, 12288 tbn, 48 tbc (default)",
+      "width": 1280,
+      "height": 720,
+      "posterExists": true,
+      "posterBytes": 25867,
+      "posterSha256": "66468e2b4267edc06a299cf7723ab0035488e900f55a45f37459001d367c3077"
+    },
+    {
+      "scene": 6,
+      "bytes": 71886,
+      "sha256": "761d5bfdf1fbbc7f46b2f63c17a05e313428d79d104e81fcd01ce4389ffd4ac8",
+      "durationSeconds": 8.0,
+      "videoStream": "Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p, 1280x720 [SAR 1:1 DAR 16:9], 68 kb/s, 24 fps, 24 tbr, 12288 tbn, 48 tbc (default)",
+      "width": 1280,
+      "height": 720,
+      "posterExists": true,
+      "posterBytes": 42579,
+      "posterSha256": "4b02cf95139e059d9ec344fc645b9d0c905882e801b12e9dc04546ae4a3c7176"
+    },
+    {
+      "scene": 7,
+      "bytes": 53357,
+      "sha256": "c0ef6dc62bb0a6de0425662ca113c76c190e5c8f6d4f009ad13f614aef54bf1a",
+      "durationSeconds": 8.0,
+      "videoStream": "Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p, 1280x720 [SAR 1:1 DAR 16:9], 50 kb/s, 24 fps, 24 tbr, 12288 tbn, 48 tbc (default)",
+      "width": 1280,
+      "height": 720,
+      "posterExists": true,
+      "posterBytes": 31536,
+      "posterSha256": "c77c6c72cc423027a687a82606f8e1e4adba32589bf6a17ba56912be5c94c578"
+    }
+  ]
+}

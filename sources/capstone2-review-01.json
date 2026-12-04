@@ -1,0 +1,28 @@
+{
+  "promptNumber": 1,
+  "promptAuthor": "Parent AI assistant under student direction; not a student-authored message",
+  "exactReceivedPrompt": "Context: ITE270 Assignment2 production for seven-scene The Last Library Light in outputs/module9-assignment2. Goal: review the generated original illustration video sources against the existing story and identify factual scene mismatches. Constraints: read-only; do not control browsers, modify media or invent recordings; only assets that actually exist. Output: concise scene-by-scene consistency notes and any fixes. Check: inspect story-data.json and work/build-capstone2-media.cjs. This is actual prompt 1 for the assignment's five-part AI prompt log. Send result when complete.",
+  "inspected": [
+    "outputs/module9-assignment2/story-data.json",
+    "work/build-capstone2-media.cjs",
+    "outputs/module9-assignment2/site/media file names and byte sizes",
+    "outputs/module9-assignment2/sources/three-version.json"
+  ],
+  "sceneFindings": [
+    {"scene": 1, "finding": "Library window, rain, lamp, shelves and open book match the isolation setup. Rain reset is not seamless: t*380 modulo300 leaves an80px phase jump at the loop boundary.", "suggestion": "Change rain displacement to t*300 or another integer multiple of300."},
+    {"scene": 2, "finding": "Open book, moving slip with lantern mark and warm lamp match the invitation scene. The marks on the slip are decorative strokes; the actual invitation words must remain in accessible HTML."},
+    {"scene": 3, "finding": "Catalog drawers, cards and map match the recognition scene. This SVG background is flat artwork; it does not itself fulfill the separate Three.js or Meshy3D requirement.", "suggestion": "Retain the planned separate live Three.js drawer object, clear of the text."},
+    {"scene": 4, "finding": "Empty chair, lamp and sign match the welcome scene. The sign is blank artwork; HTML carries its meaning."},
+    {"scene": 5, "finding": "Map, note card and pencil match the planned two-path turning point. Actual choices may remain future branch work if this week's assignment only requires the motion stage."},
+    {"scene": 6, "finding": "Morning window, sun and book on the chair match the storyboard's implied company. No filmed people or bag movement is represented, consistent with the existing illustrative shot plan. Stars are still emitted by window(true), which is a minor daytime inconsistency.", "suggestion": "Optionally omit stars for day=true."},
+    {"scene": 7, "finding": "Book, new card, lamp and evening window match the generosity ending. Caption text must carry the readable card quote, as decorative card marks do not spell it out."}
+  ],
+  "crossSceneFindings": [
+    "All seven MP4s and posters existed at review time. MP4 sizes ranged from53165 to101614 bytes. Duration and codec were not independently probed in this review.",
+    "The existing story-data shot plan describes10-12 second clips and several filmed shots. Current generator creates8-second vector animations for every scene. Eight seconds is within Assignment2's5-20 second limit; logs and delivery notes should describe the actual production method.",
+    "The existing story-data sound sources describe planned original field recordings. If the current audio is synthesized, logs must say so and must not claim those field recordings occurred.",
+    "Three.js metadata reports version0.187.0 under the MIT license. This review did not independently verify the upstream license contents."
+  ],
+  "mutationsPerformed": "No project assets changed; only this explicitly requested report file was created.",
+  "verificationLimits": "Source consistency and file existence review only; no browser playback, screenshot or audio listening performed."
+}

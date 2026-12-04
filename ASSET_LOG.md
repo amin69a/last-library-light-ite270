@@ -1,15 +1,26 @@
-# Asset and source log - Assignment 1
+# Asset log - The Last Library Light Assignment 2
 
-- Instructor starter: https://drjulsgilliam.github.io/ITE__270/capstone/template/story-template.zip . Course-supplied practice template and three MP4 clips, used as directed in Tutorial 1.
-- Tutorial: https://drjulsgilliam.github.io/ITE__270/capstone/tutorial-1.html . Template reuse, extra scenes, loop behavior and temporary-media guidance.
-- scene1.mp4, scene2.mp4, scene3.mp4: exact copies of the starter's corresponding practice clips. Each is eight seconds and contains the supplied practice sound. Not original library footage.
-- scene4.mp4, scene5.mp4, scene6.mp4, scene7.mp4: copies of starter scenes 1, 2, 1 and 3 respectively. Unique filenames for each scene; deliberate stand-ins for this planning assignment.
-- poster1.jpg through poster7.jpg: stills extracted from those practice clips with FFmpeg; same provenance as their source video.
-- index.html, styles.css and script.js: AI-assisted adaptation of the course starter's scene/video/panel, observer, progress-dot, mute and pause design. Story words are original to this project.
-- favicon.svg and the seven storyboard sketches: original AI-assisted vector artwork created for this story; no stock library imagery.
-- Inter: https://github.com/google/fonts/tree/main/ofl/inter . Locally hosted variable font; accompanying OFL license retained as Inter-OFL.txt.
-- Libre Baskerville: https://github.com/google/fonts/tree/main/ofl/librebaskerville . Locally hosted variable font; accompanying OFL license retained as LibreBaskerville-OFL.txt.
-- Future library clips, narration, ambience, synthesized bell cue and a 3D drawer render: PLANNED ONLY. No claim of recording, rendering, licensing or completion yet.
+Production date: 5 December 2026. AI assistance: OpenAI Codex. The assets below describe actual production, not the earlier proposed filming plan.
 
-The temporary practice footage intentionally does not illustrate the library story. The storyboard shows the intended final visual direction.
+| Files | Source and method | License and credit |
+| --- | --- | --- |
+| media/scene1.mp4 through media/scene7.mp4 | Original scene-specific SVG illustrations, animated in work/build-capstone2-media.cjs and encoded locally with FFmpeg; 8 seconds, 1280x720. Rain/window, invitation/book, catalog/map, chair/lamp, two paths, morning room and final note respectively. | Original project illustrations and animation with OpenAI Codex assistance. No stock or course practice footage retained. |
+| media/poster1.jpg through media/poster7.jpg | First-frame renders of those same original illustrations. | Same provenance and credit as their source scene. |
+| media/ambient1.mp3 | Original synthesized rain and low ventilation tones. | Original procedural audio with OpenAI Codex assistance; not a field recording. |
+| media/ambient2.mp3 | Original paper-like filtered noise, low room tone and quieter rain. | Original procedural audio with OpenAI Codex assistance. |
+| media/ambient3.mp3 | Original wood-like pulses and drawer-like noise. | Original procedural audio with OpenAI Codex assistance. |
+| media/ambient4.mp3 | Original room hum and sparse page-like rustles. | Original procedural audio with OpenAI Codex assistance. |
+| media/ambient5.mp3 | Original quiet tick pulses and room tone. | Original procedural audio with OpenAI Codex assistance. |
+| media/ambient6.mp3 | Original synthesized bird-like chirps and room tone. | Original procedural audio with OpenAI Codex assistance; no claim of recorded birds. |
+| media/ambient7.mp3 | Original pencil/book-like noise and gentler rain. | Original procedural audio with OpenAI Codex assistance. |
+| media/choice-bell.mp3 | Original synthesized 659.25 Hz bell with decaying harmonic and soft start/end; cue for the turning point. | Original procedural audio with OpenAI Codex assistance. |
+| media/voice1.mp3 through media/voice7.mp3 | Seven student-supplied voice1.ogg through voice7.ogg recordings received 5 December 2026 for this project. Converted using the libopus decoder, conservative leading-silence trimming, short fades and two-pass loudness normalization. Original OGG files are preserved in the submission package. | Student-provided narration for this coursework; used at the student’s direction. No borrowed or synthetic voice. |
+| drawer-3d.js | Original Three.js model assembled from box geometries: case, tray, paper index cards and brass handle. No imported model. | Original model code with OpenAI Codex assistance. |
+| vendor/three.module.js, vendor/three.core.js, vendor/LICENSE | Official Three.js npm release fetched from npm/unpkg; exact version recorded in ../sources/three-version.json and version information in the library. Source: https://www.npmjs.com/package/three . | MIT; credit three.js authors. Full license retained in vendor/LICENSE. |
+| Inter.ttf, Inter-OFL.txt | Google Fonts Inter: https://github.com/google/fonts/tree/main/ofl/inter . | SIL Open Font License 1.1; Inter project authors. Full license retained. |
+| LibreBaskerville.ttf, LibreBaskerville-OFL.txt | Google Fonts Libre Baskerville: https://github.com/google/fonts/tree/main/ofl/librebaskerville . | SIL Open Font License 1.1; Libre Baskerville authors. Full license retained. |
+| favicon.svg | Original vector book/light mark from this project's first stage. | Original AI-assisted project artwork. |
+| index.html, styles.css, script.js | Adapted from the instructor's Interactive MP4 Story Template: https://drjulsgilliam.github.io/ITE__270/capstone/template/story-template.zip . Course template supplies the scene/video/panel and controls pattern; implementation revised for original media, cross-fading audio, voice integration and scroll effects. | Course-supplied educational template; credit Dr. G / ITE 270. Original revisions with OpenAI Codex assistance. |
+| story-script.json, voice-manifest.js, narration-studio.html | Original exact-script export, real-file narration manifest and local-only recording tool. | Original project code and story with OpenAI Codex assistance. |
 
+Creation tools: Node.js and Sharp for SVG rasterization; FFmpeg (locally installed @ffmpeg-installer/win32-x64 distribution, https://www.npmjs.com/package/@ffmpeg-installer/win32-x64) for encoding; Python and NumPy for waveform synthesis. Tool executables are not site media. No commercial songs, movie/game footage, unlicensed stock, or recordings of other people are used.

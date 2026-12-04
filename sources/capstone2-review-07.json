@@ -1,0 +1,16 @@
+{
+  "promptNumber": 7,
+  "promptAuthor": "Parent AI assistant under student direction; not a student-authored message",
+  "exactReceivedPrompt": "Context: site/index.html and styles.css for the library story. Goal: review mobile readability and keyboard access. Constraints: source-only; no browser, report potential defects honestly. Output: exact prompt and findings work/capstone2-review-07.json. Check: panel widths at phone size, type sizes, controls, semantic headings, focus styles, no hidden essential script, decorative objects cannot block text. Prompt 7.",
+  "findings": [
+    "At<=800px the text panel becomes100% of the scene content width, with25px inner padding and16px body text at1.75 line height. Scene padding leaves43px left for the fixed progress dots. Actual narrow-phone wrapping still needs browser verification.",
+    "The first screen has one h1 containing the story title and a subordinate h2 opening chapter; subsequent scene titles are h2. Scenes are named regions, controls are native buttons and dots have descriptive aria-labels.",
+    "Keyboard focus has a visible3px gold outline. The skip link becomes visible on focus. Pause and mute expose aria-pressed. Scene buttons are keyboard operable. Dot hit targets are30px square, above the24px target minimum but below a44px comfort target.",
+    "Text lives in solid#132722 panels and is not hidden at baseline. Decorative video, color layers, SVG map and lantern are aria-hidden and pointer-events:none.3D uses a named role=img wrapper and an aria-hidden canvas.",
+    "Desktop3D is positioned separately to the right of text. On mobile it becomes a normal-flow slot above the panel. This avoids intended rectangle overlap, but actual model/map geometry placement still needs screenshots.",
+    "Secondary controls and labels are mostly12-14px, smaller than body copy but readable in principle. Fixed header could be crowded at extremely narrow widths; test at320px as well as common375px.",
+    "Potential essential-text readability issue from the motion controller: pausing an in-progress opacity reveal can leave words faint until Resume. Finish text reveals on pause if necessary."
+  ],
+  "verificationLimits": "Source inspection only; no browser execution, microphone use or listening performed.",
+  "mutationsPerformed": "Only this explicitly requested report file was created."
+}

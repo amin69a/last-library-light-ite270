@@ -1,0 +1,15 @@
+{
+  "promptNumber": 5,
+  "promptAuthor": "Parent AI assistant under student direction; not a student-authored message",
+  "exactReceivedPrompt": "Context: site/script.js controls seven silent MP4 backgrounds. Goal: find autoplay, stale play promise, multi-video and reduced-motion defects. Constraints: source-only, no UI calls, no fabricated tests. Output: exact prompt and findings work/capstone2-review-05.json. Check: one active video, initial autoplay attribute absent, pause/resume and reduced-motion changes, focus/visibility. Prompt 5.",
+  "findings": [
+    "All seven video tags omit autoplay. Initialization sets muted=true, autoplay=false and pauses every video. activate() pauses all outgoing videos and requests play only for the active scene.",
+    "Reduced-motion starts with posters: playVideo rejects automatic playback when reduce.matches is true, while explicit Play scene is permitted. The media-query change handler pauses all videos, finishes animations and shows manual controls.",
+    "Potential stale-promise defect in the inspected snapshot: playVideo increments one global playToken and pauses the video if an older token resolves. If a newer play request targets the same currently active video, an older completion can pause that newer valid playback. The latest callback does not restart it. Guard actual active/paused/reduced/visibility state rather than every stale same-video token.",
+    "The post-play continuation checks paused and active scene, but not document.hidden or a changed reduced-motion state. A pending play promise resolving after a visibility/reduced-motion transition could violate the new policy in some timing cases.",
+    "When document becomes hidden, videos are paused; on return, the current scene is resumed subject to reduced-motion and Pause All. No focus/blur-only policy is implemented, which is not itself required by the assignment.",
+    "Play failure exposes an explicit manual button. Actual one-video behavior, promise timing and browser autoplay restrictions remain untested in this source-only review."
+  ],
+  "verificationLimits": "Source inspection only; no browser execution, microphone use or listening performed.",
+  "mutationsPerformed": "Only this explicitly requested report file was created."
+}

@@ -1,0 +1,22 @@
+{
+  "promptNumber": 2,
+  "promptAuthor": "Parent AI assistant under student direction; not a student-authored message",
+  "exactReceivedPrompt": "Context: generated clips plus seven original synthesized ambience MP3s in outputs/module9-assignment2/site/media. Goal: audit audio construction and actual levels for narrative distinction and legal provenance. Constraints: no fake listening claims; inspect work/build-capstone2-audio.py and sources/audio-analysis.json only; read-only project, report file allowed. Output: findings and exact prompt in work/capstone2-review-02.json; concise summary to me. Check: verify 7 ambiences, one cue, fades, consistent RMS and no field-recording claims. Actual five-part prompt 2.",
+  "inspected": ["work/build-capstone2-audio.py", "outputs/module9-assignment2/sources/audio-analysis.json"],
+  "findings": [
+    "The generator and report contain exactly seven ambience tracks, each eight seconds at44100Hz, and one0.9-second choice-bell cue.",
+    "Every source waveform is mean-centered, normalized toward0.055RMS, given a0.2-second edge fade-in and fade-out, and limited to0.85peak before writing mono16-bit WAV. The cue uses the shorter len/8 edge, about0.1125 seconds.",
+    "Reported ambience RMS values range0.0540818 to0.0549632, approximately-25.34 to-25.20dBFS, a spread of about0.14dB. The loudest reported ambience peak is0.730934, leaving about2.72dB of source-waveform headroom. The cue's RMS is0.0360193 and peak0.146644, so it is quieter than the ambience in RMS terms.",
+    "Construction supports at least three clearly different intended timbres: filtered-noise rain, low-frequency wood-like pulses and rustles, clock-like1100Hz ticks, and swept1700Hz bird-like chirps. Room-tone and paper/pencil textures provide additional scene variation. Actual perceptual distinction still needs a listening check; none was performed in this review.",
+    "All audio is explicitly described as original procedural synthesis. No microphone audio, field recordings, commercial samples or student narration are fabricated in these inspected files. The source report uses the label Original project asset, which is an ownership/provenance statement rather than a grant of a standardized public license.",
+    "The reported levels are calculated before MP3 encoding. They do not prove the decoded96kbps MP3 peaks or RMS; a post-encode decode measurement would be the stronger final verification.",
+    "The write() function's loop argument is unused. Edge fades prevent an amplitude discontinuity at the boundary, but they also cause an8-second cyclic dip. This is not a seamless equal-power internal loop. Cross-fading between scenes must be implemented and tested separately in the web audio controller."
+  ],
+  "suggestedChecks": [
+    "Listen to all seven encoded tracks at the site's actual gain, especially whether ambient2/ambient7 are perceptually distinct enough.",
+    "Decode the final MP3s to verify peak/RMS after encoding; do not describe the source WAV metrics as MP3 measurements.",
+    "Credit the sounds as original AI-assisted procedural synthesis in ASSET_LOG.md, not field recordings or Audacity edits unless those edits actually occur."
+  ],
+  "verificationLimits": "Source and existing numerical-report audit only. No audio listening, fresh signal measurement, browser playback or scene cross-fade test performed.",
+  "mutationsPerformed": "Only this explicitly requested review report was created."
+}

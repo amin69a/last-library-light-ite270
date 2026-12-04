@@ -1,0 +1,74 @@
+[
+  {
+    "name": "ambient1",
+    "duration": 8.0,
+    "sampleRate": 44100,
+    "source": "Original procedural synthesis in build-capstone2-audio.py",
+    "license": "Original project asset",
+    "peak": 0.26686251158046687,
+    "rms": 0.054081824042121744
+  },
+  {
+    "name": "ambient2",
+    "duration": 8.0,
+    "sampleRate": 44100,
+    "source": "Original procedural synthesis in build-capstone2-audio.py",
+    "license": "Original project asset",
+    "peak": 0.7309335389260819,
+    "rms": 0.05477935584957641
+  },
+  {
+    "name": "ambient3",
+    "duration": 8.0,
+    "sampleRate": 44100,
+    "source": "Original procedural synthesis in build-capstone2-audio.py",
+    "license": "Original project asset",
+    "peak": 0.7165150861776125,
+    "rms": 0.05496318098118915
+  },
+  {
+    "name": "ambient4",
+    "duration": 8.0,
+    "sampleRate": 44100,
+    "source": "Original procedural synthesis in build-capstone2-audio.py",
+    "license": "Original project asset",
+    "peak": 0.43727193418341126,
+    "rms": 0.05422083886762093
+  },
+  {
+    "name": "ambient5",
+    "duration": 8.0,
+    "sampleRate": 44100,
+    "source": "Original procedural synthesis in build-capstone2-audio.py",
+    "license": "Original project asset",
+    "peak": 0.525571682665776,
+    "rms": 0.05449841140718063
+  },
+  {
+    "name": "ambient6",
+    "duration": 8.0,
+    "sampleRate": 44100,
+    "source": "Original procedural synthesis in build-capstone2-audio.py",
+    "license": "Original project asset",
+    "peak": 0.3313836313575605,
+    "rms": 0.054872407956827234
+  },
+  {
+    "name": "ambient7",
+    "duration": 8.0,
+    "sampleRate": 44100,
+    "source": "Original procedural synthesis in build-capstone2-audio.py",
+    "license": "Original project asset",
+    "peak": 0.7294329808593047,
+    "rms": 0.05479894861810754
+  },
+  {
+    "name": "choice-bell",
+    "duration": 0.9,
+    "sampleRate": 44100,
+    "source": "Original procedural synthesis in build-capstone2-audio.py",
+    "license": "Original project asset",
+    "peak": 0.14664400051912188,
+    "rms": 0.036019323234351676
+  }
+]

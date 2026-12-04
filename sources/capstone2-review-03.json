@@ -1,0 +1,16 @@
+{
+  "promptNumber": 3,
+  "promptAuthor": "Parent AI assistant under student direction; not a student-authored message",
+  "exactReceivedPrompt": "Context: site/drawer-3d.js and locally downloaded vendor Three.js in outputs/module9-assignment2. Goal: verify original 3D object construction, license credit facts and non-overlap design. Constraints: source inspection only, no browser automation or file changes except report. Output: exact prompt and findings to work/capstone2-review-03.json. Check: actual imported version/license, real geometries and camera, reduced-motion event input, mobile slot CSS. Prompt 3.",
+  "findings": [
+    "drawer-3d.js imports local vendor/three.module.js, which imports local three.core.js. The core declares REVISION187, matching three-version.json version0.187.0.",
+    "vendor/LICENSE contains the MIT grant and copyright2010-2026 three.js authors. The JavaScript carries an MIT license header. Preserve that file and credit the actual library version in ASSET_LOG.md.",
+    "This is a real programmatically constructed3D model: BoxGeometry meshes build a cabinet, separate sliding tray, eight cards with tabs, and a brass handle. It uses MeshStandardMaterial, a PerspectiveCamera, hemisphere light and directional light. No borrowed model or Meshy output is claimed.",
+    "The renderer is event-driven rather than a continuous animation loop. The story:3d detail.progress changes tray depth and model Y rotation; the moving field is currently unused.",
+    "The coordinating story script sends a fixed0.55 progress when reduced motion is enabled, so scrolling should not move the3D object then. Initial progress is0.35 until the first event; this might cause a single pose change at first interaction. A browser check is needed.",
+    "Desktop CSS positions the model slot at right4%, width43%, with the text panel occupying the left portion; their intended rectangles have a gap. On screens<=800px, the model slot becomes a normal-flow235px-high grid item ordered before the panel, so it should not cover text.",
+    "If WebGL construction/rendering throws, the canvas is hidden and the original catalog background remains. This graceful fallback does not prove that the3D rubric item renders on the target browser."
+  ],
+  "verificationLimits": "Source inspection only; no browser execution, microphone use or listening performed.",
+  "mutationsPerformed": "Only this explicitly requested report file was created."
+}
