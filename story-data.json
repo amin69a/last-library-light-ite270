@@ -1,0 +1,145 @@
+{
+  "title": "The Last Library Light",
+  "student": "Mandana Shayeganfar",
+  "theme": "Discovery and belonging",
+  "pitch": "The Last Library Light is a quiet mystery about finding a place to belong. It follows Mira, a new college student who discovers a handwritten invitation in a nearly empty library. The story is for students who know the feeling of being new, uncertain, or unnoticed. I want the viewer to leave feeling hopeful, as if a small act of kindness can make an unfamiliar place feel welcoming. At the turning point, the viewer will choose whether Mira follows the invitation to meet others or leaves a new invitation for the next lonely reader.",
+  "oneSentence": "A new student follows an anonymous trail through a closing library and discovers that belonging can mean accepting an invitation or creating one for someone else.",
+  "scenes": [
+    {
+      "id": 1,
+      "title": "After Closing",
+      "arc": "Beginning",
+      "picture": "Wide view of a library window in evening rain; a small amber light remains on.",
+      "lines": [
+        "Mira stays in the library after her last class, pretending to finish a page she has read three times.",
+        "Outside, groups of students hurry through the rain together.",
+        "She knows her way around campus now, but she has not found a place that feels like hers."
+      ],
+      "shot": "Animate an original library-window drawing with rain and a slow camera drift.",
+      "seconds": 12,
+      "sound": "Soft rain against glass and a distant ventilation hum",
+      "source": "Planned original recording of rain/room tone, edited in Audacity",
+      "mood": "Isolated",
+      "motion": "Text fades in; the window-rain layer moves more slowly than the page.",
+      "interaction": "Planned reveal 1: Open the book reveals the handwritten invitation.",
+      "click": "Open the book",
+      "reveal": "If you are lost, find the light we leave for you."
+    },
+    {
+      "id": 2,
+      "title": "The Invitation",
+      "arc": "Beginning",
+      "picture": "Overhead view of an open book, a handwritten slip, and a warm desk lamp.",
+      "lines": [
+        "A narrow slip of paper falls from the book beside her.",
+        "Someone has written, 'If you are lost, find the light we leave for you,' above a tiny drawing of a lantern.",
+        "Mira almost leaves it on the desk, then notices the same symbol on an old catalog drawer."
+      ],
+      "shot": "Film a paper invitation falling from a book under a desk lamp; no people in frame.",
+      "seconds": 10,
+      "sound": "A close paper rustle over quieter rain",
+      "source": "Planned original paper-handling recording and rain ambience",
+      "mood": "Curious",
+      "motion": "The lantern mark becomes visible as the scene enters view.",
+      "interaction": "No new reveal; the reader follows the invitation to the next scene."
+    },
+    {
+      "id": 3,
+      "title": "Names in the Drawer",
+      "arc": "Middle",
+      "picture": "A wooden catalog drawer with index cards; an inset perspective drawing marks the planned 3D shot.",
+      "lines": [
+        "The drawer holds cards left by students who once felt just as new.",
+        "One describes a first day without a familiar face; another remembers eating lunch alone.",
+        "Behind them is a small map leading to a reading room Mira has never noticed."
+      ],
+      "shot": "Render an original simple 3D catalog drawer opening, with blank index cards; add legible words as HTML.",
+      "seconds": 12,
+      "sound": "Low wood creak and a gentle drawer slide; rain recedes",
+      "source": "Planned original drawer recording; original rendered clip",
+      "mood": "Recognition",
+      "motion": "A route line grows across the map on scroll.",
+      "interaction": "Planned reveal 2: Read a card reveals a previous student's message.",
+      "click": "Read a card",
+      "reveal": "My first week was quiet too. You are not the only one."
+    },
+    {
+      "id": 4,
+      "title": "A Place Kept Open",
+      "arc": "Middle",
+      "picture": "An empty reading-room chair, a desk lamp, and a small handwritten sign beside a window.",
+      "lines": [
+        "In the reading room, one lamp shines over an empty chair.",
+        "A sign says that a student reading circle meets here in the morning, and that a seat is always kept for someone new.",
+        "For the first time that evening, the silence feels like room to breathe."
+      ],
+      "shot": "Animate an original empty-chair and lamp illustration with subtle dust and warm light.",
+      "seconds": 12,
+      "sound": "Warm reading-room air and faint pages turning; rain drops away",
+      "source": "Planned original room-tone and page-turn recordings",
+      "mood": "Welcome",
+      "motion": "The lamp's light layer fades in as the scene enters.",
+      "interaction": "Planned reveal 3: Lift the sign reveals the meeting invitation.",
+      "click": "Lift the sign",
+      "reveal": "Tomorrow, before your first class. The empty chair is for you."
+    },
+    {
+      "id": 5,
+      "title": "What Will You Leave?",
+      "arc": "Middle / turning point",
+      "picture": "Two objects on a desk: a map toward the reading room and a blank note card with a pencil.",
+      "lines": [
+        "Beside the lamp are a map and a blank card.",
+        "Mira can follow the invitation tomorrow, or write a message for the next person who needs it.",
+        "The viewer chooses which small beginning she makes: follow the light, or leave a light."
+      ],
+      "shot": "Film an overhead still-life of a hand-free desk with a map, blank card, and pencil.",
+      "seconds": 10,
+      "sound": "A quiet clock and a soft single bell cue at the choice",
+      "source": "Planned original clock recording and original synthesized bell cue",
+      "mood": "Possibility",
+      "motion": "Two paths gradually brighten as their choice is introduced.",
+      "interaction": "Planned two-button choice: Follow the light -> scene 6; Leave a light -> scene 7.",
+      "choices": [
+        "Follow the light",
+        "Leave a light"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Follow the Light",
+      "arc": "Ending A",
+      "picture": "Morning light fills the reading room; a book rests on the formerly empty chair.",
+      "lines": [
+        "In the morning, Mira returns with the map folded in her pocket.",
+        "At the reading-room door, someone moves a bag from the empty chair and smiles.",
+        "She has not become a different person overnight; she has simply accepted a place that was waiting for her."
+      ],
+      "shot": "Animate an original sunrise over the empty-chair composition; imply company through books, not filmed people.",
+      "seconds": 12,
+      "sound": "Bright birds, a chair movement, and soft room ambience",
+      "source": "Planned original birds and chair recordings",
+      "mood": "Connection",
+      "motion": "A restrained sunrise fade replaces the dark window.",
+      "interaction": "Ending A of the planned branch. Week 1 shows it in the linear scroll."
+    },
+    {
+      "id": 7,
+      "title": "Leave a Light",
+      "arc": "Ending B",
+      "picture": "A fresh handwritten card lies inside the opening book; the lamp remains on in the evening window.",
+      "lines": [
+        "Mira writes, 'Your first quiet week is not your whole story,' and slips the card into a book.",
+        "She leaves the lamp on for the next reader and walks outside with a lighter step.",
+        "The library is still unfamiliar, but now it holds something of hers."
+      ],
+      "shot": "Film a new note inside a book under the same lamp, ending on the warm window illustration.",
+      "seconds": 10,
+      "sound": "A pencil scratch, a closing book, and gentler rain",
+      "source": "Planned original pencil, book, and rain recordings",
+      "mood": "Generosity",
+      "motion": "The card's final line appears, then the light holds steady.",
+      "interaction": "Ending B of the planned branch. Week 1 shows it after Ending A."
+    }
+  ]
+}
